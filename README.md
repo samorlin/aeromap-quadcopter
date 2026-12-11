@@ -48,6 +48,10 @@ The key engineering lesson was the need to validate subsystem interfaces physica
 
 *Earlier under-frame battery concept, before the retention redesign.*
 
+## Flight-test footage
+
+[Watch the 30-second flight-test preview](flight-tests/flight-test-preview.mp4) or [view the full-length recording information](flight-tests/README.md).
+
 ## Explore the repository
 
 | Section | Contents |
@@ -59,6 +63,7 @@ The key engineering lesson was the need to validate subsystem interfaces physica
 | [Performance modelling](docs/performance-method.md) | General hover and endurance calculation methodology |
 | [Engineering reflections](docs/engineering-reflections.md) | Personal learning and engineering process |
 | [Images](images/) | Team CAD render and early/final prototype photographs |
+| [Flight-test footage](flight-tests/) | Recorded indoor test footage and full-length viewing copy link |
 | [Asset provenance](assets/README.md) | Source filenames and scope of the selected archive |
 | [Publication checklist](docs/publication-checklist.md) | Remaining approval and review checks |
 

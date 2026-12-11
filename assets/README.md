@@ -15,8 +15,12 @@ Selected original files copied from the team's shared project Drive (Prototype f
 
 The render shows an earlier assembly concept. Revision names are taken from the source files and do not establish the as-flown configuration. Manufacturing settings and CAD geometry have not been independently validated for fabrication. Review embedded metadata and all necessary permissions before any public release.
 
-No raw final flight logs, complete assessment documents or flight videos are included in this archive. The original Drive remains the source of truth.
+No raw final flight logs or complete assessment documents are included in this archive. The original Drive remains the source of truth.
 
 ## Additional prototype photographs
 
 Nine photographs supplied directly by Sam Orlin on 11 December 2026 are stored under `images/final/`. Descriptive filenames were assigned; the supplied image bytes were preserved. Review the images and embedded metadata before public release.
+
+## Flight-test video
+
+A 30-second resized, muted excerpt of the user-supplied MP4 is included in `flight-tests/`. The full-length compressed viewing copy is retained in the owner's private Google Drive and linked from the flight-test notes. The original is not stored in Git history.
