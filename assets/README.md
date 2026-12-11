@@ -1,10 +1,18 @@
-# Portfolio assets
+# Selected asset provenance
 
-The selected CAD and image files originate in the shared project Drive. The intended asset layout is:
+Selected original files copied from the team's shared project Drive (Prototype files and Group 15 Mac222 folders) into this private portfolio. Files were renamed for navigation; the original binary content was preserved.
 
-- `cad/battery-retention/` — Fusion 360 battery mount revisions.
-- `images/` — selected project imagery.
-- `manufacturing/` — selected manufacturing files, if approved.
-- `flight-tests/` — approved videos or screenshots, if available.
+| Repository path | Original filename |
+| --- | --- |
+| `cad/battery-retention/battery-mount-v1.f3d` | battery mount.f3d |
+| `cad/battery-retention/battery-mount-v2.f3d` | battery mount 2.f3d |
+| `cad/battery-retention/updated-battery-mount.f3d` | updated battery mount.f3d |
+| `cad/battery-retention/final-battery-mount-design.f3d` | final battery mount design.f3d |
+| `manufacturing/new-frame-ply.lbrn2` | new frame ply.lbrn2 |
+| `images/quadcopter-cad-render.png` | ded5c0d6-2bb9-42b7-9740-55a41eda8923.PNG |
+| `images/early-frame-top.jpg` | IMG-20261022-WA0059.jpg |
+| `images/early-frame-side.jpg` | IMG-20261022-WA0061.jpg |
 
-The binary assets are not yet committed to GitHub. The original shared Drive remains the source of truth. Review any assets and Git history for permissions and personal details before making the repository public.
+The render shows an earlier assembly concept. Revision names are taken from the source files and do not establish the as-flown configuration. Manufacturing settings and CAD geometry have not been independently validated for fabrication. Review embedded metadata and all necessary permissions before any public release.
+
+No raw final flight logs, complete assessment documents or flight videos are included in this archive. The original Drive remains the source of truth.

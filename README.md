@@ -1,50 +1,59 @@
 # AeroMAP Quadcopter | Quadfather
 
-**University of Sheffield · Aerospace Design II · 2026**  
-**Personal engineering portfolio — Sam Orlin, Control Lead**
+**University of Sheffield · MAC222 Aerospace Design II · 2026**  
+**Sam Orlin — Control Lead**
 
-## Overview
+![Early Quadfather assembly concept with plywood truss arms, camera and landing skids](images/quadcopter-cad-render.png)
 
-A multidisciplinary university design project involving the design, manufacture, integration and flight testing of a small quadcopter. The project brought together structural design, propulsion, flight control, performance analysis and systems integration.
+*Team CAD render of the earlier under-frame battery concept; the mounting arrangement was subsequently revised.*
 
-This repository documents my personal engineering experience as Control Lead rather than claiming sole authorship of the team's aircraft.
+## Project overview
+
+Quadfather was a multidisciplinary university engineering project to design, manufacture, integrate and flight-test a quadcopter for a remote visual inspection application. The team explored a hybrid laser-cut plywood and additively manufactured airframe to balance mass, robustness, manufacturability and component integration.
+
+This repository is a personal engineering portfolio documenting my contribution as Control Lead, alongside selected team artifacts. The aircraft was a collaborative design, not a solo project.
 
 ## My contributions
 
-| Area | Engineering experience |
+| Area | Work undertaken |
 | --- | --- |
-| Flight control | Flight-controller configuration using Betaflight, radio integration, control-channel mapping and flight-mode setup. |
-| Electronics integration | Wiring and soldering, receiver setup, motor-direction checks and troubleshooting during bench integration. |
-| Mechanical prototyping | Fusion 360 CAD, FDM additive manufacturing, fit and tolerance assessment, and iteration of mounting and retention concepts. |
-| Performance analysis | Hover-force and electrical-power calculations, comparison of endurance predictions and experimental measurement planning. |
-| Verification and testing | Pre-flight checks, observation of flight behaviour, post-test inspection and identification of corrective design actions. |
-| Team engineering | Communicating technical decisions, coordinating subsystem interfaces and documenting lessons from prototype development. |
+| Flight control | Betaflight configuration, radio integration, receiver channel mapping, flight-mode setup and motor-response checks. |
+| Electronics integration | Wiring, soldering, bench integration and fault investigation. |
+| Mechanical design | Fusion 360 battery retention and mounting iterations; assessment of fit, tolerances, clearances and fastener interfaces. |
+| Manufacturing | FDM prototyping, physical fit checks and iterative component redesign. |
+| Performance analysis | Hover-thrust and endurance modelling, comparison of electrical power at equivalent thrust and experimental verification planning. |
+| Verification | Controlled flight testing, post-flight inspection, failure analysis and corrective design changes. |
 
-## Engineering approach
+## Design, manufacture and iteration
 
-The work followed an iterative design–build–test cycle:
+The initial design used laser-cut birch plywood truss arms, printed mounts and landing skids. Initial flight trials demonstrated stable hover but revealed inadequate ground clearance beneath the battery. A crash prompted a revised airframe using thicker plywood and a top-mounted battery-retention concept. Later tests identified further mechanical interface and mounting issues.
 
-1. Identify requirements and subsystem interfaces.
-2. Develop candidate designs and assess trade-offs between mass, manufacturability, robustness and performance.
-3. Build prototypes and check physical fit, electronics integration and operation.
-4. Conduct controlled tests and compare observations with expectations.
-5. Investigate failure modes, revise the design and repeat verification.
+The key engineering lesson was the need to validate subsystem interfaces physically, rather than relying on CAD geometry alone, and to distinguish successful hover from full mission verification.
 
-## Lessons learned
+| Early prototype — top | Early prototype — side |
+| --- | --- |
+| ![Top view of early plywood prototype](images/early-frame-top.jpg) | ![Side view of early prototype](images/early-frame-side.jpg) |
 
-- Physical clearance and tolerance checks matter as much as nominal CAD geometry.
-- A stable initial flight does not, by itself, demonstrate robustness across an entire mission.
-- Test predictions need clearly documented assumptions and should be distinguished from measured results.
-- Mechanical and electrical integration should be verified incrementally before flight.
-- Design changes should be traceable to observed problems, with follow-up tests to assess their effectiveness.
+## Explore the repository
 
-## Repository structure
+| Section | Contents |
+| --- | --- |
+| [Design and flight testing](docs/design-and-flight-testing.md) | Design evolution, observed issues and corrective actions |
+| [Battery retention](docs/battery-retention.md) | Mechanical integration, design decisions and verification |
+| [CAD revisions](cad/battery-retention/) | Four native Fusion 360 battery-mount files |
+| [Manufacturing](manufacturing/) | Selected original LightBurn plywood frame project |
+| [Performance modelling](docs/performance-method.md) | General hover and endurance calculation methodology |
+| [Engineering reflections](docs/engineering-reflections.md) | Personal learning and engineering process |
+| [Images](images/) | Team CAD render and early prototype photographs |
+| [Asset provenance](assets/README.md) | Source filenames and scope of the selected archive |
+| [Publication checklist](docs/publication-checklist.md) | Remaining approval and review checks |
 
-- [Engineering reflections](docs/engineering-reflections.md) — personal technical learning and development process.
-- [Portfolio publication checklist](docs/publication-checklist.md) — checks before adding project artifacts or making the repository public.
+## Tools and methods
 
-## Attribution and confidentiality
+Fusion 360 · FDM 3D printing · Laser cutting / LightBurn · Betaflight · RC electronics · Engineering calculations · Experimental verification · Iterative design
 
-This was a collaborative academic project. The contributions of the structures, propulsion, performance, integration and project management team members are acknowledged.
+## Attribution and permissions
 
-The original project documentation, CAD files, detailed performance results and other potentially restricted materials are not included. They remain with the project team. This repository is a private personal portfolio draft; any further material or public release requires confirmation of the relevant university, project and team permissions. No open-source license is granted for third-party project material.
+This was a collaborative academic project. Contributions of the structures, propulsion, performance, integration and project management team members are acknowledged. Selected artifacts were copied with the account owner's authorization into this private portfolio repository. Original project files remain in the team's Drive.
+
+This is not an open-source manufacturing release or a flight-safety approval. Raw performance logs, full assessment submissions and student identifiers have not been deliberately included. Further distribution, public visibility and licensing require confirmation of the relevant project, sponsor, team and university permissions.
