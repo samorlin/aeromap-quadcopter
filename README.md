@@ -67,12 +67,31 @@ The key engineering lesson was the need to validate subsystem interfaces physica
 | [Asset provenance](assets/README.md) | Source filenames and scope of the selected archive |
 | [Publication checklist](docs/publication-checklist.md) | Remaining approval and review checks |
 
+## Public portfolio preparation
+
+A separate, clean-history recruiter-facing repository is planned. See the [public portfolio draft](docs/public-portfolio-draft.md). This private archive retains original CAD, manufacturing files and test media; publication is subject to assessment completion and explicit permissions.
+
 ## Tools and methods
 
 Fusion 360 · FDM 3D printing · Laser cutting / LightBurn · Betaflight · RC electronics · Engineering calculations · Experimental verification · Iterative design
+
+## Team contributions
+
+Quadfather was developed by Group 15 as a six-person multidisciplinary university team.
+
+| Role | Project responsibility |
+| --- | --- |
+| Project Management | Planning, coordination, risk management and project delivery |
+| Structures | Airframe concepts, structural design and analysis |
+| Propulsion | Motor and propeller evaluation and propulsion testing |
+| Performance | Mass, endurance and performance assessment |
+| Integration | Assembly, subsystem interfaces and manufacturing coordination |
+| Control — Sam Orlin | Flight control, electronics integration, battery mounting development and testing |
+
+These describe the team's role allocations, not exclusive ownership of individual tasks. Design, manufacturing and testing involved collaboration across roles. Teammates will be named in the public version where they agree to the attribution.
 
 ## Attribution and permissions
 
 This was a collaborative academic project. Contributions of the structures, propulsion, performance, integration and project management team members are acknowledged. Selected artifacts were copied with the account owner's authorization into this private portfolio repository. Original project files remain in the team's Drive.
 
-This is not an open-source manufacturing release or a flight-safety approval. Raw performance logs, full assessment submissions and student identifiers have not been deliberately included. Further distribution, public visibility and licensing require confirmation of the relevant project, sponsor, team and university permissions.
+**All rights reserved by the respective rights holders. No open-source licence is granted.** This material is for engineering portfolio review, not a manufacturing release or flight-safety approval. Any reuse beyond applicable law or GitHub's platform terms requires permission from the relevant rights holders. Raw performance logs, full assessment submissions and student identifiers have not been deliberately included. Further distribution, public visibility and licensing require confirmation of the relevant project, sponsor, team and university permissions.
