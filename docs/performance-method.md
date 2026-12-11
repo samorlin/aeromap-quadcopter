@@ -1,6 +1,6 @@
 # Performance modelling approach
 
-The design used mass, thrust and electrical power estimates to compare candidate configurations. The following relationships describe the general calculation method; they are not the sponsor's final measured performance data.
+The design used mass, thrust and electrical power estimates to compare candidate configurations. The following relationships describe the general calculation method; they are not the project's final measured performance data.
 
 For a level hover with four equally loaded motors:
 

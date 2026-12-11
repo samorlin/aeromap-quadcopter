@@ -1,6 +1,6 @@
 # Selected asset provenance
 
-Selected original files copied from the team's shared project Drive (Prototype files and Group 15 Mac222 folders) into this private portfolio. Files were renamed for navigation; the original binary content was preserved.
+Selected original project artefacts from the Group 15 academic design project, presented as engineering portfolio evidence. Files were renamed for navigation; the original binary content was preserved.
 
 | Repository path | Original filename |
 | --- | --- |
@@ -13,14 +13,16 @@ Selected original files copied from the team's shared project Drive (Prototype f
 | `images/early-frame-top.jpg` | IMG-20261022-WA0059.jpg |
 | `images/early-frame-side.jpg` | IMG-20261022-WA0061.jpg |
 
-The render shows an earlier assembly concept. Revision names are taken from the source files and do not establish the as-flown configuration. Manufacturing settings and CAD geometry have not been independently validated for fabrication. Review embedded metadata and all necessary permissions before any public release.
+The render shows an earlier assembly concept. Revision names are taken from the source files and do not establish the as-flown configuration. Manufacturing settings and CAD geometry have not been independently validated for fabrication.
 
-No raw final flight logs or complete assessment documents are included in this archive. The original Drive remains the source of truth.
+No raw final flight logs or complete assessment documents are included in this archive. Original project documentation is retained separately.
 
 ## Additional prototype photographs
 
-Nine photographs supplied directly by Sam Orlin on 11 December 2026 are stored under `images/final/`. Descriptive filenames were assigned; the supplied image bytes were preserved. Review the images and embedded metadata before public release.
+Nine photographs supplied directly by Sam Orlin on 11 December 2026 are stored under `images/final/`. Descriptive filenames were assigned; the supplied image bytes were preserved.
 
 ## Flight-test video
 
-A 30-second resized, muted excerpt of the user-supplied MP4 is included in `flight-tests/`. The full-length compressed viewing copy is retained in the owner's private Google Drive and linked from the flight-test notes. The original is not stored in Git history.
+A 30-second resized, muted excerpt of the user-supplied MP4 is included in `flight-tests/`. The full-length recording is retained separately and is not included in the current portfolio.
+
+See [intellectual property and attribution](../RIGHTS.md). No open-source licence is granted.

@@ -9,9 +9,9 @@
 
 ## Project overview
 
-Quadfather was a multidisciplinary university engineering project to design, manufacture, integrate and flight-test a quadcopter for a remote visual inspection application. The team explored a hybrid laser-cut plywood and additively manufactured airframe to balance mass, robustness, manufacturability and component integration.
+Quadfather was developed by a six-person student team as part of MAC222 Aerospace Design II at the University of Sheffield. The academic design brief simulated an industrial engineering contract for **AeroMAP Ltd, a fictional company** requiring a quadcopter for remote visual inspection. The project involved design, manufacture, integration and flight testing. The team explored a hybrid laser-cut plywood and additively manufactured airframe to balance mass, robustness, manufacturability and component integration.
 
-This repository is a personal engineering portfolio documenting my contribution as Control Lead, alongside selected team artifacts. The aircraft was a collaborative design, not a solo project.
+This repository is a personal engineering portfolio documenting my contribution as Control Lead, alongside selected team engineering artefacts. The aircraft was a collaborative design, not a solo project.
 
 ## My contributions
 
@@ -50,7 +50,7 @@ The key engineering lesson was the need to validate subsystem interfaces physica
 
 ## Flight-test footage
 
-[Watch the 30-second flight-test preview](flight-tests/flight-test-preview.mp4) or [view the full-length recording information](flight-tests/README.md).
+[Watch the 30-second flight-test preview](flight-tests/flight-test-preview.mp4) or [read the flight-test notes](flight-tests/README.md).
 
 ## Explore the repository
 
@@ -63,13 +63,9 @@ The key engineering lesson was the need to validate subsystem interfaces physica
 | [Performance modelling](docs/performance-method.md) | General hover and endurance calculation methodology |
 | [Engineering reflections](docs/engineering-reflections.md) | Personal learning and engineering process |
 | [Images](images/) | Team CAD render and early/final prototype photographs |
-| [Flight-test footage](flight-tests/) | Recorded indoor test footage and full-length viewing copy link |
+| [Flight-test footage](flight-tests/) | Recorded indoor test footage and context |
 | [Asset provenance](assets/README.md) | Source filenames and scope of the selected archive |
-| [Publication checklist](docs/publication-checklist.md) | Remaining approval and review checks |
-
-## Public portfolio preparation
-
-A separate, clean-history recruiter-facing repository is planned. See the [public portfolio draft](docs/public-portfolio-draft.md). This private archive retains original CAD, manufacturing files and test media; publication is subject to assessment completion and explicit permissions.
+| [Intellectual property and attribution](RIGHTS.md) | Project ownership context and permitted use |
 
 ## Tools and methods
 
@@ -88,10 +84,12 @@ Quadfather was developed by Group 15 as a six-person multidisciplinary universit
 | Integration | Assembly, subsystem interfaces and manufacturing coordination |
 | Control — Sam Orlin | Flight control, electronics integration, battery mounting development and testing |
 
-These describe the team's role allocations, not exclusive ownership of individual tasks. Design, manufacturing and testing involved collaboration across roles. Teammates will be named in the public version where they agree to the attribution.
+These describe the team's role allocations, not exclusive ownership of individual tasks. Design, manufacturing and testing involved collaboration across roles. Individual responsibilities are credited by role; this portfolio focuses on my contribution as Control Lead.
 
-## Attribution and permissions
+## Intellectual property and attribution
 
-This was a collaborative academic project. Contributions of the structures, propulsion, performance, integration and project management team members are acknowledged. Selected artifacts were copied with the account owner's authorization into this private portfolio repository. Original project files remain in the team's Drive.
+This is a University of Sheffield group coursework project for a fictional customer, AeroMAP Ltd. Under the simulated project Statement of Requirement, all project-related intellectual property is assigned to AeroMAP within the academic scenario. The actual rights of the University of Sheffield and other applicable rights holders are reserved.
 
-**All rights reserved by the respective rights holders. No open-source licence is granted.** This material is for engineering portfolio review, not a manufacturing release or flight-safety approval. Any reuse beyond applicable law or GitHub's platform terms requires permission from the relevant rights holders. Raw performance logs, full assessment submissions and student identifiers have not been deliberately included. Further distribution, public visibility and licensing require confirmation of the relevant project, sponsor, team and university permissions.
+**All rights reserved. No open-source licence is granted.** The repository is presented for engineering portfolio review, not as a commercial product, an approved manufacturing release or flight-safety certification. Raw performance logs, full assessment submissions and student contact details are not included in the current portfolio.
+
+See [Intellectual property and attribution](RIGHTS.md) for further details.
