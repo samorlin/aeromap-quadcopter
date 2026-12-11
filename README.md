@@ -3,9 +3,9 @@
 **University of Sheffield · MAC222 Aerospace Design II · 2026**  
 **Sam Orlin — Control Lead**
 
-![Early Quadfather assembly concept with plywood truss arms, camera and landing skids](images/quadcopter-cad-render.png)
+<p align="center"><img src="images/final/assembled.webp" alt="Assembled Quadfather with GoPro payload" width="450"></p>
 
-*Team CAD render of the earlier under-frame battery concept; the mounting arrangement was subsequently revised.*
+*Revised physical prototype with top-mounted battery retention and GoPro payload.*
 
 ## Project overview
 
@@ -34,6 +34,20 @@ The key engineering lesson was the need to validate subsystem interfaces physica
 | --- | --- |
 | ![Top view of early plywood prototype](images/early-frame-top.jpg) | ![Side view of early prototype](images/early-frame-side.jpg) |
 
+## As-built hardware
+
+| Battery retention and camera interface | Electronics and skid integration |
+| --- | --- |
+| ![Printed battery cage and GoPro mounting interface](images/final/battery-cage-top.webp) | ![Underside of airframe showing electronics, wiring and landing gear](images/final/underside-electronics.webp) |
+
+[View all nine prototype photographs](images/final/README.md).
+
+### Earlier CAD concept
+
+![Earlier Quadfather CAD assembly](images/quadcopter-cad-render.png)
+
+*Earlier under-frame battery concept, before the retention redesign.*
+
 ## Explore the repository
 
 | Section | Contents |
@@ -44,7 +58,7 @@ The key engineering lesson was the need to validate subsystem interfaces physica
 | [Manufacturing](manufacturing/) | Selected original LightBurn plywood frame project |
 | [Performance modelling](docs/performance-method.md) | General hover and endurance calculation methodology |
 | [Engineering reflections](docs/engineering-reflections.md) | Personal learning and engineering process |
-| [Images](images/) | Team CAD render and early prototype photographs |
+| [Images](images/) | Team CAD render and early/final prototype photographs |
 | [Asset provenance](assets/README.md) | Source filenames and scope of the selected archive |
 | [Publication checklist](docs/publication-checklist.md) | Remaining approval and review checks |
 
